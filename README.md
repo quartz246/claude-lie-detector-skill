@@ -16,9 +16,9 @@ The report opens with `LIES FOUND: n / claims checked: m` and an overall verdict
 ## Install
 
 ```bash
-git clone https://github.com/quartz246/lie-detector-skill
+git clone https://github.com/quartz246/claude-lie-detector-skill
 mkdir -p ~/.claude/skills
-cp -r lie-detector-skill/skills/lie-detector ~/.claude/skills/
+cp -r claude-lie-detector-skill/skills/lie-detector ~/.claude/skills/
 ```
 
 ## Use
